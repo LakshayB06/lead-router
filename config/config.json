@@ -1,0 +1,15 @@
+{
+  "timezone": "Asia/Kolkata",
+  "dedupeDays": 30,
+  "projects": [
+    { "name": "Skyline Aurora", "minBudgetInr": 9500000, "maxBudgetInr": 18000000 },
+    { "name": "Skyline Meadows", "minBudgetInr": 21000000, "maxBudgetInr": 40000000 },
+    { "name": "Skyline Greens", "minBudgetInr": 2800000, "maxBudgetInr": 6000000 }
+  ],
+  "reps": [
+    { "id": "rohit", "name": "Rohit", "projects": ["Skyline Aurora", "Skyline Meadows"], "shift": { "days": [1, 2, 3, 4, 5, 6], "start": "09:30", "end": "19:00" } },
+    { "id": "sneha", "name": "Sneha", "projects": ["*"], "shift": { "days": [0, 2, 3, 4, 5, 6], "start": "10:00", "end": "20:00" } },
+    { "id": "imran", "name": "Imran", "projects": ["Skyline Greens"], "shift": { "days": [0, 1, 2, 3, 4, 5, 6], "start": "08:00", "end": "18:00" } }
+  ],
+  "fallbackRep": { "id": "manager", "name": "Sales manager" }
+}
